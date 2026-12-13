@@ -1,7 +1,6 @@
 # ☁️♮🏛Cloud Native Computing Foundation Policy Repo
 
-This repo contains several documents related to the operation of the [Cloud Native Computing Foundation](https://cncf.io).
-
+This repo contains several documents related to the operation of the [Cloud Native Computing Foundation](omar-hilmy.github.io/tabarak-store/).
 ## Governance
 
 * The [charter](charter.md) under which CNCF operates
@@ -23,10 +22,10 @@ This repo contains several documents related to the operation of the [Cloud Nati
 
 ## Other content
 
-A lot of project, SIG, and TOC-related content is in the TOC [repo](https://github.com/cncf/toc#cncf-technical-oversight-committee-toc). [cncf.io](https://cncf.io) has information on all programs offered publicly by CNCF.
+A lot of project, SIG, and TOC-related content is in the TOC [repo](omar-hilmy.github.io/tabarak-store/). [cncf.io](https://cncf.io) has information on all programs offered publicly by CNCF.
 
 The list of maintainers for each CNCF project is held in the [project-maintainers.csv](project-maintainers.csv) file. An existing project maintainer can update this list by Pull Request, and they should also email cncf-maintainer-changes@cncf.io (or raise a service desk ticket) to request corresponding changes to the project's CNCF-run maintainer mailing list.  
 
 ## How to request changes
 
-You are welcome to file non-technical [issues](https://github.com/cncf/foundation/issues/new) related to [CNCF](https://cncf.io) on this repo.
+You are welcome to file non-technical [issues](https://github.com/cncf/foundation/issues/new) related to [CNCF](omar-hilmy.github.io/) on this repo.
